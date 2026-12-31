@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+
+<Configuration>
+
+	<DefaultSettings>
+		<GlobalParameters>
+			<RemapColorValue>160</RemapColorValue>
+			<LowAvatarFPSValue>8.0</LowAvatarFPSValue>
+			<IgnAudioDevice>1</IgnAudioDevice>
+		</GlobalParameters>
+		<DeviceParameters>
+			<ExposureRatio>0.0</ExposureRatio>
+			<IrisRatio>3.0</IrisRatio>
+			<PtsSolution>2</PtsSolution>
+            <MJPGPtsSolution>1</MJPGPtsSolution>
+			<ColorSpacePriority>0</ColorSpacePriority>
+			<IgnSfCaptureFilterCheck>0</IgnSfCaptureFilterCheck>
+            <BlackListDevice>0</BlackListDevice>
+		</DeviceParameters>
+	</DefaultSettings>
+
+	<CustomizedDevicesTable>
+		<Device name="PG splitter" pid="0000"> 
+			<IgnSfCaptureFilterCheck>1</IgnSfCaptureFilterCheck> 
+		</Device> 
+        <Device name="Leap Dev Kit" pid="0000"> 
+			<BlackListDevice>1</BlackListDevice> 
+		</Device>
+        <Device name="Leap Motion Controller" pid="0000"> 
+			<BlackListDevice>1</BlackListDevice> 
+		</Device>
+	</CustomizedDevicesTable>
+</Configuration>
