@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VIEW id="Template">
+  <BUTTON ID="BUTTON_STYLE_CHECKBOX" TYPE="BUTTON" left="11" top="484" width="16" height="16" Toggle="TRUE">
+    <BKIMAGE source="CheckBox.png" MULTIALPHA="TRUE" />
+  </BUTTON>
+  
+  <EDIT ID="EDIT_STYLE_1" TYPE="Edit" ALIGN="left" WIDTH="100" HEIGHT="100">
+    <BKIMAGE SOURCE="edit.png" />
+  </EDIT>
+  
+  <COMBOBOX id="COMBOBOX_STYLE_1" TYPE="CBS_DROPDOWNLIST">
+	<SUBREGIONLSPIN Width="15" Height="18" />
+    	<SUBREGIONRSPIN Width="15" Height="18" />
+    	<SUBREGIONTHUMB Width="15" Height="37" />
+    	<SUBREGIONBK Width="14" Height="386" />
+    	<SUBREGIONEDIT Width="356" Height="24" />
+    	<SUBREGIONBUTTON Width="30" Height="24" />
+    	<SUBREGIONSTATIC Width="356" Height="24" />
+    	 <LSPINIMAGE Source="ComboLeftSpin.png"/>
+    	<RSPINIMAGE Source="ComboRightSpin.png"/>
+    	<THUMBIMAGE Source="ComboSliderThumb.png"/>
+   	 <BKIMAGE Source="comboslider.png"/>
+    	<EDITIMAGE Source="combotextedit.png"/>
+    	<BTNIMAGE Source="combotext.png"/>
+    	<LISTITEMIMAGE Source="comboitembk.png"/>
+    	<STATICIMAGE Source="combotextedit.png"/>
+</COMBOBOX>
+</VIEW>

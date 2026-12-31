@@ -1,0 +1,49 @@
+<?xml version="1.0" ?>
+<VIEW ID="ABOUTDLG" left="0" top="0" width="720" height="547" MULTIALPHA="TRUE">
+	<BKIMAGE source="BG_small.png" left="0" top="0" width="720" height="547"/>
+
+	<RECT  ID="IDC_RC_PRODUCT_BITMAP" Left="0" Top="0" Width="720" Height="204"/>
+
+	<!--Statics-->
+	<IMAGE  ID="IDC_PRODUCT_BITMAP" Left="0" Top="0" Width="720" Height="204" Source="Product_small.png" MULTIALPHA="TRUE"/>
+	<STATIC ID="IDC_DESCRIPTION" align="left" Left="51" Top="105" Width="460" Height="104"/>
+	<STATIC ID="IDC_STATIC_WARNING" align="left" Left="51" Top="198" Width="460" Height="24"/>
+	<STATIC ID="IDC_TITLE_FIRST_NAME" align="right" Left="14" Top="213" Width="145" Height="16"/>
+	<STATIC ID="IDC_TITLE_LAST_NAME" align="right" Left="14" Top="245" Width="145" Height="16"/>
+	<STATIC ID="IDC_TITLE_EMAIL" align="right" Left="14" Top="277" Width="145" Height="16"/>
+	<STATIC ID="IDC_TITLE_RE_EMAIL" align="right" Left="14" Top="301" Width="145" Height="32"/>
+	<STATIC ID="IDC_TITLE_COUNTRY" align="right" Left="14" Top="341" Width="145" Height="16"/>
+	<STATIC ID="IDC_STATIC_PRIVACY" align="left" Left="167" Top="434" Width="386" Height="16"/>
+
+	<EDIT id="IDC_EDIT_FIRST_NAME" TYPE="EDIT" left="167" top="210" width="386" height="24">
+		<BKIMAGE source="edit.png" MULTIALPHA="TRUE"/>
+	</EDIT>
+	<EDIT id="IDC_EDIT_LAST_NAME" TYPE="EDIT" left="167" top="242" width="386" height="24">
+		<BKIMAGE source="edit.png" MULTIALPHA="TRUE"/>
+	</EDIT>
+	<EDIT id="IDC_EDIT_EMAIL" TYPE="EDIT" left="167" top="274" width="386" height="24">
+		<BKIMAGE source="edit.png" MULTIALPHA="TRUE"/>
+	</EDIT>
+	<EDIT id="IDC_EDIT_RE_EMAIL" TYPE="EDIT" left="167" top="306" width="386" height="24">
+		<BKIMAGE source="edit.png" MULTIALPHA="TRUE"/>
+	</EDIT>
+
+	<COMBOBOX id="IDC_COMBO_COUNTRY" style="COMBOBOX_STYLE_1" left="167" top="338" width="386" height="194"/>
+
+	<BUTTON id="IDC_CHECK_NEWSLETTERS" STYLE="BUTTON_STYLE_CHECKBOX" left="167" top="370" width="16" height="16"/>
+	<!--<BUTTON id="IDC_CHECK_INFORMATION" STYLE="BUTTON_STYLE_CHECKBOX" left="167" top="394" width="16" height="16"/>-->
+	<STATIC id="IDC_TITLE_NEWSLETTERS" align="left" left="191" top="370" width="362" height="16"/>
+	<!--<STATIC id="IDC_TITLE_INFORMATION" align="left" left="191" top="394" width="362" height="32"/>-->
+
+	<BUTTON id="IDC_BTN_REGISTER_NOW" left="167" top="456" width="190" height="32">
+		<BKIMAGE source="button.png" MULTIALPHA="TRUE" />
+	</BUTTON>
+	<BUTTON id="IDC_BTN_HAVE_REGISTERED" left="363" top="456" width="190" height="32">
+		<BKIMAGE source="button.png" MULTIALPHA="TRUE" />
+	</BUTTON>
+                <BUTTON id="IDC_BTN_REGISTER_LATER" STYLE="BUTTON_STYLE_CHECKBOX" left="562" top="456" width="16" height="16"/>
+                <STATIC id="IDC_TITLE_REMINDERME" align="left" left="586" top="456" width="120" height="32"/>
+	
+	<STATIC ID="IDC_EXTRA_DESC" align="left" Left="70" Top="499" Width="580" Height="48"/>
+	<RECT  ID="IDC_REDUCED_DIALOG" Left="0" Top="0" Width="720" Height="497"/>
+</VIEW>
