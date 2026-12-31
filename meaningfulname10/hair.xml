@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+
+<Hair>
+
+	<Guid> 1A2100F9-B0E4-4BFB-94DE-F66AFDBE7935 </Guid>
+	
+	<!-- a Male or Female hair -->
+	<Sex> Female </Sex>
+	
+	<!-- the hair's base color -->
+    <BaseColor r="172" g="122" b="90"/>
+
+	<!-- the hair's color table.
+		 DefaultColorIndex:  the color used in this component's thumbnail by Art.
+		 				     0 <= DefaultColorIndex < #(Colors count)
+	 -->
+	<ColorTable DefaultColorIndex="0">
+		<!-- define the base color's adjusted h, s, l values and its corresponded rgb color.
+			 -180 <=    h    <= 180
+			 -100 <=  s, l   <= 100
+			    0 <= r, g, b <= 255
+		-->
+		<Color h="0" s="0" l="0" r="172" g="122" b="90"/>
+		<Color h="10" s="0" l="0" r="223"  g="143" b="31"/>
+		<Color h="30"   s="-25"   l="0"   r="170"  g="160" b="49"/>
+		<Color h="50"   s="-30"   l="0"   r="140"  g="170" b="53"/>
+		<Color h="60"   s="-30"   l="0"   r="126"  g="166" b="76"/>
+		<Color h="70"   s="-30"   l="0"   r="76"  g="122" b="47"/>
+		<Color h="130"   s="-20"   l="0"   r="68"  g="158" b="117"/>
+		<Color h="170"   s="-8"   l="0"   r="64"  g="146" b="178"/>
+		<Color h="180"   s="0"   l="0"   r="43"  g="98" b="140"/>
+		<Color h="0"   s="0"   l="-30"   r="99"  g="60" b="29"/>
+		<Color h="-30"   s="0"   l="0"   r="140"  g="39" b="34"/>
+		<Color h="-30"   s="40"   l="0"   r="180"  g="0" b="11"/>
+		<Color h="-50"   s="-50"   l="0"   r="184"  g="73" b="125"/>
+		<Color h="-90"   s="-30"   l="0"   r="115"  g="65" b="84"/>
+		<Color h="-110"   s="-50"   l="-30"   r="119"  g="49" b="124"/>
+		<Color h="-110"   s="-56"   l="-28"   r="68"  g="47" b="82"/>
+		<Color h="0"   s="0"   l="-50"   r="57"  g="44" b="34"/>
+		<Color h="0"   s="-50"   l="-30"   r="82"  g="62" b="48"/>
+		<Color h="0"   s="-90"   l="-40"   r="57"  g="54" b="51"/>
+		<Color h="0"   s="-70"   l="-56"   r="47"  g="40" b="34"/>
+	</ColorTable>
+</Hair>
