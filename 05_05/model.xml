@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+
+<EditableModel>
+
+	<Guid> 548BD638-A0FE-4421-B422-F948EFABC60A </Guid>
+
+	<Sex> dontcare </Sex>
+
+	<HairColorIndex> 18 </HairColorIndex>
+	<FaceColorIndex> 7 </FaceColorIndex>
+	<BrowColorIndex> 10 </BrowColorIndex>
+	<EyeColorIndex> 11 </EyeColorIndex>
+	<MouthColorIndex> 15 </MouthColorIndex>
+
+	<LeftBrowTransform> 603 469 </LeftBrowTransform>
+	<RightBrowTransform> 420 469 </RightBrowTransform>
+	<LeftEyeTransform> 599 517 </LeftEyeTransform>
+	<RightEyeTransform> 424 517 </RightEyeTransform>
+	<NoseTransform> 511 574 </NoseTransform>
+	<MouthTransform> 511 709 </MouthTransform>
+
+</EditableModel>
