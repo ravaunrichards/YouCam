@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+
+<Eye>
+
+	<Guid> D9018380-2D8A-49E3-BE7C-2A852780E65C </Guid>
+	
+	<!-- a Male or Female eye -->
+	<Sex> female </Sex>
+		
+	<!-- the eye's base color -->
+    <BaseColor r="52" g="107" b="132"/>
+    
+    <!-- the eye's color table.
+		 DefaultColorIndex:  the color used in this component's thumbnail by Art.
+		 				     0 <= DefaultColorIndex < #(Colors count)
+	 -->
+	<ColorTable DefaultColorIndex="14">
+		<!-- define the base color's adjusted h, s, l values and its corresponded rgb color.
+			-180 <=    h    <= 180
+			-100 <=  s, l   <= 100
+			   0 <= r, g, b <= 255
+		-->
+		<Color h="0"   s="0"   l="0"   r="37"  g="130" b="170"/>
+		<Color h="15"  s="10" l="0"   r="32"  g="95" b="175"/>
+		<Color h="30"  s="-10"  l="0"   r="55"  g="50" b="250"/>
+		<Color h="50"  s="0" l="0"   r="74"  g="47" b="233"/>
+		<Color h="70"  s="0"   l="0"   r="122" g="19" b="236"/>
+		<Color h="100"  s="-30"   l="0"   r="121" g="48" b="123"/>
+		<Color h="140" s="30" l="-10"   r="146" g="28" b="70"/>
+		<Color h="153" s="25"  l="0" r="140" g="35" b="50"/>
+		<Color h="180"   s="27"   l="-5"   r="160"  g="80" b="47"/>
+		<Color h="-180"   s="70"   l="0"   r="237"  g="83" b="12"/>
+		<Color h="-20"   s="0"   l="0"   r="12"  g="166" b="153"/>
+		<Color h="-50"   s="-50"   l="0"   r="55"  g="140" b="95"/>
+		<Color h="-145"   s="48"   l="0"   r="162"  g="150" b="69"/>
+		<Color h="-116"   s="0"   l="0"   r="103"  g="143" b="41"/>
+		<Color h="-70"   s="50"   l="0"   r="17"  g="170" b="40"/>
+		<Color h="-143"   s="-52"   l="0"   r="103"  g="98" b="50"/>
+		<Color h="-180"   s="-59"   l="0"   r="86"  g="72" b="52"/>
+		<Color h="-165"   s="-34"   l="0"   r="86"  g="66" b="57"/>
+		<Color h="0"   s="-100"   l="0"   r="112"  g="112" b="112"/>
+		<Color h="0"   s="-100"   l="-40"   r="60"  g="60" b="60"/>
+		
+	</ColorTable>
+</Eye>
