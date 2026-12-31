@@ -1,0 +1,8 @@
+<keyword xmlns = "http://schemas.cyberlink.com/koan/xml/2007">
+{
+    'P': _('PRODUCTNAME'),
+    'C': _('COMPANY'),
+    'M': _('COMPANY')
+}
+</keyword>
+
