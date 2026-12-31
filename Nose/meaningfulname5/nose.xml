@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+
+<Nose>
+	
+	<Guid> DE47F662-84CF-4E6A-B7CE-0CCDAFB90715 </Guid>
+	
+	<!-- a Male or Female nose -->
+	<Sex> Male </Sex>
+	
+</Nose>
