@@ -1,0 +1,257 @@
+<?xml version="1.0"?>
+
+<Face>
+
+	<Guid> 5041410C-D705-49D0-9CAC-445BBBA8CA5E </Guid>
+	
+	<!-- a Male or Female face -->
+	<Sex> Male </Sex>
+	
+	<!-- define the best position to put in this face, 1 <= x, y <= 1024 -->
+	<Hair
+		x = "0" 
+		y = "0"		
+	/>
+
+    <!-- define the best position to put left brow in this face, 
+    	1 	<= x, y <= 1024 
+    	513 <= boundingbox_left_top_x <= 1024
+    	1   <= boundingbox_left_top_y <= 1024
+    	513 <= boundingbox_right_bottom_x <= 1024
+    	1   <= boundingbox_right_bottom_y <= 1024
+    	boundingbox_right_bottom_x >= boundingbox_left_top_x
+    	boundingbox_right_bottom_y >= boundingbox_left_top_y
+    -->
+	<Brow
+		x = "604" 
+		y = "470"	
+		boundingbox_left_top_x = "594" 		
+		boundingbox_left_top_y = "460"
+		boundingbox_right_bottom_x = "614" 	
+		boundingbox_right_bottom_y = "480"	
+	/>
+	
+	<!-- define the best position to put left eye in this face,	
+		1 	<= x, y <= 1024 
+		513 <= boundingbox_left_top_x <= 1024
+    	1   <= boundingbox_left_top_y <= 1024
+    	513 <= boundingbox_right_bottom_x <= 1024
+    	1   <= boundingbox_right_bottom_y <= 1024
+    	boundingbox_right_bottom_x >= boundingbox_left_top_x
+    	boundingbox_right_bottom_y >= boundingbox_left_top_y
+    -->
+	<Eye
+		x = "600" 
+		y = "518"	
+		boundingbox_left_top_x = "590" 		
+		boundingbox_left_top_y = "508"
+		boundingbox_right_bottom_x = "610" 	
+		boundingbox_right_bottom_y = "528"	
+	/>
+	
+	<!-- define the best position to put nose in this face, 
+		1 	<= x, y <= 1024 
+		1 	<= boundingbox_left_top_x <= 1024
+    	1   <= boundingbox_left_top_y <= 1024
+    	1 	<= boundingbox_right_bottom_x <= 1024
+    	1   <= boundingbox_right_bottom_y <= 1024
+    	boundingbox_right_bottom_x >= boundingbox_left_top_x
+    	boundingbox_right_bottom_y >= boundingbox_left_top_y
+	-->
+	<Nose
+		x = "512" 
+		y = "575"
+		boundingbox_left_top_x = "512" 		
+		boundingbox_left_top_y = "585"
+		boundingbox_right_bottom_x = "512" 	
+		boundingbox_right_bottom_y = "595"	
+	/>
+	
+	<!-- define the best position to put left eye in this face, 
+		1 	<= x, y <= 1024 
+		1 	<= boundingbox_left_top_x <= 1024
+    	1   <= boundingbox_left_top_y <= 1024
+    	1 	<= boundingbox_right_bottom_x <= 1024
+    	1   <= boundingbox_right_bottom_y <= 1024
+    	boundingbox_right_bottom_x >= boundingbox_left_top_x
+    	boundingbox_right_bottom_y >= boundingbox_left_top_y
+	-->
+	<Mouth
+		x = "512"
+		y = "710"
+		boundingbox_left_top_x = "512" 		
+		boundingbox_left_top_y = "700"
+		boundingbox_right_bottom_x = "512" 	
+		boundingbox_right_bottom_y = "720"	
+	/>
+	
+	<!-- define the best position to put decorator at left ear in this face, 
+		1 <= x, y <= 1024 
+	-->
+	<Ear
+		x = "700" 
+		y = "597"
+	/>
+	
+	<!-- the face's color table -->
+	
+	<ColorTable>
+
+        <Color r="253" g="218" b="200">
+            <Shadow r="153"  g="102"  b="76"/>
+            <Lightness  r="255" g="233" b="222"/>
+            <Ear h="0" s="0" l="18"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="253" g="218" b="200"/>
+            <Layer3 r="204"  g="145"  b="115"/>
+            <Layer4 r="253" g="218" b="200"/>
+            <Layer5 r="230" g="176"  b="148"/>
+            <Layer6 r="255" g="233" b="222"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+	
+        <Color r="236" g="186" b="159">
+            <Shadow r="125" g="77" b="49"/>
+            <Lightness  r="253" g="220" b="202"/>
+            <Ear h="0" s="0" l="0"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="236" g="186" b="159"/>
+            <Layer3 r="158"  g="99"  b="65"/>
+            <Layer4 r="236" g="186" b="159"/>
+            <Layer5 r="194" g="122"  b="80"/>
+            <Layer6 r="253" g="220" b="202"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+
+         <Color r="252" g="184" b="149">
+            <Shadow r="130"  g="83"  b="57"/>
+            <Lightness  r="251" g="206" b="181"/>
+            <Ear h="0" s="0" l="0"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="252" g="184" b="149"/>
+            <Layer3 r="162"  g="120"  b="88"/>
+            <Layer4 r="252" g="184" b="149"/>
+            <Layer5 r="181"  g="134"  b="98"/>
+            <Layer6 r="251" g="206" b="181"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="212" g="157" b="115">
+            <Shadow r="130"  g="83"  b="57"/>
+            <Lightness  r="251" g="206" b="181"/>
+            <Ear h="0" s="0" l="0"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="212" g="157" b="115"/>
+            <Layer3 r="162"  g="120"  b="88"/>
+            <Layer4 r="212" g="157" b="115"/>
+            <Layer5 r="181" g="134"  b="98"/>
+            <Layer6 r="239" g="185" b="144"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="222" g="145" b="104">
+            <Shadow r="128"  g="72"  b="42"/>
+            <Lightness  r="253" g="177" b="136"/>
+            <Ear h="1" s="40" l="1"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="222" g="145" b="104"/>
+            <Layer3 r="169"  g="101"  b="64"/>
+            <Layer4 r="222" g="145" b="104"/>
+            <Layer5 r="198" g="121"  b="81"/>
+            <Layer6 r="253" g="177" b="136"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="222" g="171" b="104">
+            <Shadow r="126"  g="73"  b="29"/>
+            <Lightness  r="249" g="200" b="137"/>
+            <Ear h="6" s="55" l="-21"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="222" g="171" b="104"/>
+            <Layer3 r="170"  g="103"  b="47"/>
+            <Layer4 r="222" g="171" b="104"/>
+            <Layer5 r="216" g="140"  b="73"/>
+            <Layer6 r="249" g="200" b="137"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="180" g="115" b="52">
+            <Shadow r="83"  g="49"  b="17"/>
+            <Lightness  r="232" g="142" b="64"/>
+            <Ear h="6" s="45" l="-30"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="180" g="115" b="52"/>
+            <Layer3 r="112"  g="68"  b="25"/>
+            <Layer4 r="180" g="115" b="52"/>
+            <Layer5 r="129" g="79"  b="30"/>
+            <Layer6 r="232" g="142" b="64"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="159" g="91" b="25">
+            <Shadow r="56"  g="34" b="12"/>
+            <Lightness  r="165" g="100" b="38"/>
+            <Ear h="0" s="45" l="-30"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="159" g="91" b="25"/>
+            <Layer3 r="79"  g="50" b="20"/>
+            <Layer4 r="159" g="91" b="25"/>
+            <Layer5 r="111" g="58"  b="6"/>
+            <Layer6 r="165" g="100" b="38"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="129" g="79" b="49">
+            <Shadow r="49" g="31" b="21"/>
+            <Lightness  r="106" g="67" b="42"/>
+            <Ear h="-4" s="29" l="-36"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="129" g="79" b="49"/>
+            <Layer3 r="98"  g="60"  b="35"/>
+            <Layer4 r="129" g="79" b="49"/>
+            <Layer5 r="73" g="45"  b="26"/>
+            <Layer6 r="106" g="67" b="42"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="131" g="70" b="10">
+            <Shadow r="40"  g="23" b="6"/>
+            <Lightness  r="179" g="95" b="13"/>
+            <Ear h="-6" s="31" l="-36"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="131" g="70" b="10"/>
+            <Layer3 r="64"  g="38" b="11"/>
+            <Layer4 r="131" g="70" b="10"/>
+            <Layer5 r="85" g="52"  b="19"/>
+            <Layer6 r="179" g="95" b="13"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="104" g="53" b="2">
+            <Shadow r="53"  g="29" b="5"/>
+            <Lightness  r="132" g="68" b="4"/>
+            <Ear h="-8" s="36" l="-50"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="104" g="53" b="2"/>
+            <Layer3 r="53"  g="29" b="5"/>
+            <Layer4 r="104" g="53" b="2"/>
+            <Layer5 r="55" g="28"  b="1"/>
+            <Layer6 r="132" g="68" b="4"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+        
+        <Color r="76" g="52" b="2">
+            <Shadow r="29"  g="20" b="1"/>
+            <Lightness  r="87" g="62" b="9"/>
+            <Ear h="9" s="18" l="-57"/>
+            <Layer1 r="0"   g="0"   b="0"/>
+            <Layer2 r="76" g="52" b="2"/>
+            <Layer3 r="46"  g="32" b="1"/>
+            <Layer4 r="76" g="52" b="2"/>
+            <Layer5 r="46"  g="32" b="1"/>
+            <Layer6 r="87" g="62" b="9"/>
+            <Layer7 r="0"   g="0"   b="0"/>
+        </Color>
+    </ColorTable>
+    
+</Face>
