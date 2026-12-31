@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+
+<Brow>
+	
+	<Guid> 67188AFE-1A1F-427B-A248-494E9D207798 </Guid>
+	
+	<!-- a Male or Female brow -->
+	<Sex> Female </Sex>
+	
+	<!-- the brow's color table -->
+	<ColorTable>
+        <Color r="226"  g="226"    b="226"/>
+        <Color r="243"  g="221"    b="151"/>
+        <Color r="221"  g="177"    b="71"/>
+        <Color r="198"  g="156"    b="109"/>
+        <Color r="117"  g="76"   b="36"/>
+        <Color r="96"    g="57"   b="19"/>
+        <Color r="153"  g="134"     b="117"/>
+        <Color r="70"  g="48"     b="28"/>
+        <Color r="51"  g="30"   b="14"/>
+        <Color r="59"  g="53"   b="51"/>  
+        <Color r="49"  g="33"   b="28"/>
+        <Color r="0"  g="0"   b="0"/>       
+    </ColorTable>
+    
+</Brow>
