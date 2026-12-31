@@ -1,0 +1,45 @@
+<CLFxDec version="1.0">
+  <Header>
+    <Information title="CLFxDec Exported XML"/>
+    <Extension userData=""/>
+  </Header>
+  <EffectInfo effectName="EffectName_IDS_DSP_Vi_Pfx_Smoke_simulation_Lite.xml" thumbnail="thumb_smoke.png" aniThumbnail="thumb_smoke.png" classID="CLASSID_GENERAL" duration="0" timeOffset="0" faceTrack="true"/>
+  <EffectList>
+    <Layer type="Dsp">
+      <Content>
+        <Effect effectID="CES_PlugIn_VirtualPfx\Smoke_simulation_Lite.xml">
+          <Parameter paramID="01" name="Left_Y-Position" value="CDCC4C3F"/>
+          <Parameter paramID="02" name="Left_X-Position" value="CDCCCC3E"/>
+          <Parameter paramID="03" name="Angle" value="00000000"/>
+          <Parameter paramID="04" name="Right_Y-Position" value="CDCC4C3F"/>
+          <Parameter paramID="05" name="Right_X-Position" value="9A99193F"/>
+          <Parameter paramID="06" name="Angle" value="0000803F"/>
+
+<!-- 
+note: param combine should always use the Correct DSP param type 
+ex: 
+FACE_CENTER_Y   -> PARAM_DT_FLOAT
+FACE_CENTER_X   -> PARAM_DT_FLOAT
+FACE_ROLL_ANGLE -> PARAM_DT_FLOAT  
+ -->
+          <ParamMap posType="PARAM_DT_COMBINE" index="0">
+            <ParamCombine DspParamIdx = "0" DspParamType="FACE_CENTER_Y" DspParamOffset = "0" >
+            </ParamCombine>
+            <ParamCombine DspParamIdx = "1" DspParamType="FACE_CENTER_X" DspParamOffset = "-0.5">
+            </ParamCombine>
+            <ParamCombine DspParamIdx = "2" DspParamType="FACE_ROLL_ANGLE_NOUSE" DspParamOffset = "-0.5">
+            </ParamCombine>
+            <ParamCombine DspParamIdx = "3" DspParamType="FACE_CENTER_Y" DspParamOffset = "0" >
+            </ParamCombine>
+            <ParamCombine DspParamIdx = "4" DspParamType="FACE_CENTER_X" DspParamOffset = "0.5">
+            </ParamCombine>
+            <ParamCombine DspParamIdx = "5" DspParamType="FACE_ROLL_ANGLE_NOUSE" DspParamOffset = "0.5">
+            </ParamCombine>
+
+          </ParamMap>
+          
+        </Effect>
+      </Content>
+    </Layer>
+  </EffectList>
+</CLFxDec>

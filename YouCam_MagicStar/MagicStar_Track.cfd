@@ -1,0 +1,26 @@
+<CLFxDec version="1.0">
+  <Header>
+    <Information title="CLFxDec Exported XML"/>
+    <Extension userData=""/>
+  </Header>
+  <EffectInfo effectName="EffectName_IDS_DSP_Vi_Pfx_Magic_Star.xml" thumbnail="thumb_magicstar.png" aniThumbnail="thumb_magicstar.png" classID="CLASSID_GENERAL" duration="0" timeOffset="0" faceTrack="true"/>
+  <EffectList>
+    <Layer type="Dsp">
+      <Content>
+        <Effect effectID="CES_PlugIn_VirtualPfx\Magic_Star.xml">
+	  <Parameter paramID="01" name="Y-Position" value="0000003F"/>
+          <Parameter paramID="02" name="X-Position" value="0000003F"/>
+          <Parameter paramID="03" name="Size" value="9A99993E"/>
+          <ParamMap posType="PARAM_DT_COMBINE" index="0">
+            <ParamCombine DspParamIdx = "0" DspParamType="FACE_CENTER_Y" DspParamOffset = "0" >
+	          </ParamCombine>
+            <ParamCombine DspParamIdx = "1" DspParamType="FACE_CENTER_X" DspParamOffset = "0">
+	          </ParamCombine>
+            <ParamCombine DspParamIdx = "2" DspParamType="FACE_SIZE" DspParamOffset = "0">
+	          </ParamCombine>
+          </ParamMap>
+        </Effect>
+      </Content>
+    </Layer>
+  </EffectList>
+</CLFxDec>

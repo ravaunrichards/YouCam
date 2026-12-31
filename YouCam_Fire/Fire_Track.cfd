@@ -1,0 +1,28 @@
+<CLFxDec version="1.0">
+  <Header>
+    <Information title="CLFxDec Exported XML"/>
+    <Extension userData=""/>
+  </Header>
+  <EffectInfo effectName="EffectName_IDS_DSP_Vi_Pfx_Fire_Simulation.xml" thumbnail="thumb_fire.png" aniThumbnail="thumb_fire.png" classID="CLASSID_GENERAL" duration="" timeOffset="" faceTrack="true"/>
+  <EffectList>
+    <Layer type="Dsp">
+      <Content>
+        <Effect effectID="CES_PlugIn_VirtualPfx\Fire_Simulation.xml">
+          <Parameter paramID="01" name="Y-Position" value="0000003F"/>
+          <Parameter paramID="02" name="X-Position" value="0000003F"/>
+	
+	  <ParamMap posType="PARAM_DT_COMBINE" index="0">
+
+	    <ParamCombine DspParamIdx = "0" DspParamType="FACE_CENTER_Y" DspParamOffset = "-0.8" >
+	    </ParamCombine>
+
+	    <ParamCombine DspParamIdx = "1" DspParamType="FACE_CENTER_X" DspParamOffset = "0">
+	    </ParamCombine>
+
+	  </ParamMap>
+
+        </Effect>
+      </Content>
+    </Layer>
+  </EffectList>
+</CLFxDec>
