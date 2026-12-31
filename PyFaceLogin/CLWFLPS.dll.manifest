@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+
+	<assemblyIdentity
+		type="win32"
+		name="CLWFLPS.dll"
+		version="1.0.0.0" 
+	/>
+
+	<file name="CLWFLPS.dll">
+		<comClass 
+			description="CLWFLPS Component" 
+			clsid="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}" 
+			threadingModel="Both" 
+		/>
+	</file>
+	
+</assembly>

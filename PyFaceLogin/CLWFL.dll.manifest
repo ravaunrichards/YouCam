@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+
+	<assemblyIdentity
+		type="win32"
+		name="CLWFL.dll"
+		version="1.0.0.0" 
+	/>
+
+	<file name="CLWFL.dll">
+		<comClass 
+			description="WebcamFaceLogin Component" 
+			clsid="{D3B87114-4522-405B-9A7A-00376B6EA617}" 
+			threadingModel="Both" 
+		/>
+		
+		<comClass 
+			description="WebcamFaceLoginDatabase Component" 
+			clsid="{EE441C73-2A8B-490C-B99E-27276E9C0E26}" 
+			threadingModel="Both" 
+		/>
+		
+		<comClass 
+			description="WebcamFaceLoginUserDB Component" 
+			clsid="{4D96ED74-3D78-4254-9438-FB64401F6D62}" 
+			threadingModel="Both" 
+		/>
+
+    <comClass
+			description="WebcamFaceLoginMediaObject Component"
+			clsid="{6C955D54-1CC7-4BE4-94C4-53F9647851E1}"
+			threadingModel="Both"
+		/>
+	</file>
+
+	<comInterfaceExternalProxyStub
+		iid="{E6799112-24A5-4af9-922A-9AE639338CBE}"
+		name="IEnumCaptureDevices interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+
+	<comInterfaceExternalProxyStub
+		iid="{EE956F9B-0238-4ad1-8D22-F840BB11222B}"
+		name="IVideoCaptureDeviceSettings interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+	
+	<comInterfaceExternalProxyStub
+		iid="{17CC9A5B-63C8-4874-B63F-7C7293D2B5F9}"
+		name="IVideoWindowSettings interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+
+	<comInterfaceExternalProxyStub
+		iid="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+		name="IWebcamFaceLogin interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+	
+	<comInterfaceExternalProxyStub
+		iid="{1243F453-18F7-4C4F-B44C-36752FB66D1A}"
+		name="IUserAccount interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+	
+	<comInterfaceExternalProxyStub
+		iid="{1F8D4327-495A-4A3C-87E7-B2D955378BA6}"
+		name="IWebcamFaceLoginDatabase interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+	
+	<comInterfaceExternalProxyStub
+		iid="{9B7F1EA3-830D-4862-87B8-413EE92133D8}"
+		name="IWebcamFaceLoginUserDB interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+	
+	<comInterfaceExternalProxyStub
+		iid="{16CEB3FE-BFFE-4C73-8D24-0C0208E0D304}"
+		name="_IWebcamFaceLoginEvents interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+
+  <comInterfaceExternalProxyStub
+		iid="{67045300-8AC3-48FC-AF59-048DBD5570E2}"
+		name="IWebcamFaceLoginMediaObject interface"
+		baseInterface="{00000000-0000-0000-C000-000000000046}"
+		proxyStubClsid32="{556DB00F-4B33-4278-A06A-B7B95C68DFE4}"
+	/>
+  
+</assembly>
