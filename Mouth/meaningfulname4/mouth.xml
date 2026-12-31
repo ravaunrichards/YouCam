@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+
+<Mouth>
+
+	<Guid> 5247B420-B19F-44A6-A56F-8074C53B7BB6 </Guid>
+
+	<!-- a Male or Female mouth -->
+	<Sex> Female </Sex>
+	
+	<!-- the mouth's base color -->
+	<BaseColor r="187" g="93" b="74"/>
+
+	<!-- the mouth's color table.
+		 DefaultColorIndex:  the color used in this component's thumbnail by Art.
+		 				     0 <= DefaultColorIndex < #(Colors count)
+	 -->
+	<ColorTable DefaultColorIndex="0">
+		<!-- define the base color's adjusted h, s, l values and its corresponded rgb color.
+			 -180 <=    h    <= 180
+			 -100 <=  s, l   <= 100
+			    0 <= r, g, b <= 255
+		-->
+		<Color h="0"   s="0"   l="0"   r="187"  g="93"  b="74"/>
+		<Color h="10"  s="10"  l="0"   r="173"  g="98"  b="59"/>
+		<Color h="20"   s="20"   l="0"   r="187"  g="114" b="40"/>
+		<Color h="0"   s="30"   l="0"   r="184"  g="68" b="42"/>
+		<Color h="-10"   s="0"   l="0"   r="176"  g="82" b="81"/>
+		<Color h="-20"   s="10"   l="0"   r="193"  g="49" b="72"/>
+		<Color h="-30"   s="10"   l="0"   r="162"  g="63" b="94"/>
+		<Color h="-40"   s="0"   l="0"   r="165"  g="62" b="111"/>
+		<Color h="-40"   s="30"   l="0"   r="194"  g="65" b="127"/>
+		<Color h="-60"   s="-20"   l="0"   r="158"  g="76" b="143"/>
+		<Color h="-90"   s="-20"   l="0"   r="126"  g="74" b="153"/>
+		<Color h="10"   s="-20"   l="0"   r="159"  g="108" b="80"/>
+		<Color h="10"   s="-30"   l="-10"   r="133"  g="92" b="70"/>
+		<Color h="-20"   s="10"   l="-30"   r="115"  g="45" b="54"/>
+		<Color h="0"   s="20"   l="-20"   r="144"  g="59" b="43"/>
+		<Color h="-8"   s="-20"   l="-13"   r="134"  g="73" b="71"/>
+		<Color h="-45"   s="-26"   l="0"   r="123"  g="67" b="102"/>
+		<Color h="0"   s="40"   l="0"   r="196"  g="57" b="29"/>
+		<Color h="0"   s="45"   l="-15"   r="173"  g="47" b="20"/>
+		<Color h="-27"   s="40"   l="-32"   r="159"  g="26" b="63"/>
+	</ColorTable>
+	
+</Mouth>
